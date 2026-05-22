@@ -1,8 +1,8 @@
-package com.example.controller;
+package com.example.book_management.controller;
 
-import com.example.form.BookForm;
-import com.example.model.Book;
-import com.example.service.BookService;
+import com.example.book_management.form.BookForm;
+import com.example.book_management.model.Book;
+import com.example.book_management.service.BookService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;

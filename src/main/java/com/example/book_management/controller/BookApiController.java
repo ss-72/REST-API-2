@@ -1,7 +1,7 @@
-package com.example.controller;
+package com.example.book_management.controller;
 
-import com.example.model.Book;
-import com.example.service.BookService;
+import com.example.book_management.model.Book;
+import com.example.book_management.service.BookService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,8 +1,8 @@
-package com.example.form;
+package com.example.book_management.form;
 
 import jakarta.validation.constraints.*;
-import com.example.validation.ValidISBN;
-import com.example.validation.ValidPrice;
+import com.example.book_management.validation.ValidISBN;
+import com.example.book_management.validation.ValidPrice;
 
 public class BookForm {
     @NotBlank(message = "タイトルは必須です")

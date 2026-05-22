@@ -1,4 +1,4 @@
-package com.example.validation;
+package com.example.book_management.validation;
 
 import jakarta.validation.ConstraintValidator;
 import jakarta.validation.ConstraintValidatorContext;

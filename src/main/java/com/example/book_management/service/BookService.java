@@ -1,7 +1,7 @@
-package com.example.service;
+package com.example.book_management.service;
 
-import com.example.model.Book;
-import com.example.repository.BookRepository;
+import com.example.book_management.model.Book;
+import com.example.book_management.repository.BookRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.List;
